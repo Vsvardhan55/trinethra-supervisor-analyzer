@@ -54,7 +54,7 @@ function App() {
         <div className="panel">
           <h2>Analysis Output</h2>
 
-          {!result && <p>No analysis yet.</p>}
+          {!result && <p>Awaiting transcript analysis.</p>}
 
           {result?.error && <p>{result.error}</p>}
 
