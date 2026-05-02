@@ -36,3 +36,6 @@ Frontend sends transcript to Express backend. Backend prompts Ollama and returns
 - Editable analyst review workflow
 - Transcript highlighting
 - Export PDF report
+
+## Notes
+Built for DeepThought internship assignment.
