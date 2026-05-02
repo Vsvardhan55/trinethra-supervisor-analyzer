@@ -15,7 +15,7 @@ You are an industrial psychology intern assistant.
 
 Analyze the supervisor transcript of an employee/fellow.
 
-Return ONLY valid JSON.
+Return ONLY strict valid JSON.
 
 JSON format:
 
